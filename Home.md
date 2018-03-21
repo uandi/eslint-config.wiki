@@ -4,7 +4,7 @@ u+i JavaScript Style Guide
 
 ## Table of Contents
 
-1. [Types](01-Types.md)
+1. [Types](01-Types)
 2. [References](02-References.md)
 3. [Objects](03-Objects.md)
 4. [Arrays](04-Arrays.md)
